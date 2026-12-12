@@ -1,0 +1,37 @@
+# Secrets & Credentials (NEVER COMMIT)
+.env
+*.token
+request.token
+client_secrets.json
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+
+# Local Data & Generated Media
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+output/
+renders/
+audio/
+temp/
+logs/
+*.mp4
+*.wav
+*.mp3
+
+# macOS
+.DS_Store

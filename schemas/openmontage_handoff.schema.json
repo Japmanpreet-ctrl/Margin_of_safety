@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OpenMontageHandoff",
+  "type": "object",
+  "required": ["job_id", "pipeline", "rendering_engine", "test_only_not_for_publication", "script", "scenes"],
+  "properties": {
+    "job_id": { "type": "integer" },
+    "pipeline": { "type": "string", "const": "animation" },
+    "rendering_engine": { "type": "string", "enum": ["remotion", "hyperframes"] },
+    "test_only_not_for_publication": { "type": "boolean" },
+    "script": {
+      "type": "object",
+      "required": ["script_id", "version", "title", "format", "narration"]
+    },
+    "scenes": { "type": "array" }
+  }
+}

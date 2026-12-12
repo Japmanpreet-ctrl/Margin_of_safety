@@ -1,0 +1,188 @@
+# Initial 30 Engineering Case Candidates (UNVERIFIED until primary-source research)
+# Structural
+- title: Citicorp Center
+  category: structural
+  engineering_domain: skyscrapers
+  failure_mechanism: wind_brace_bolt_underdesign
+  location: New York, USA
+  incident_year: 1978
+- title: Hyatt Regency walkway collapse
+  category: structural
+  engineering_domain: buildings
+  failure_mechanism: hanger_rod_box_beam_overload
+  location: Kansas City, USA
+  incident_year: 1981
+- title: Tacoma Narrows Bridge
+  category: structural
+  engineering_domain: bridges
+  failure_mechanism: aeroelastic_flutter
+  location: Washington, USA
+  incident_year: 1940
+- title: Millennium Bridge
+  category: structural
+  engineering_domain: bridges
+  failure_mechanism: synchronous_lateral_excitation
+  location: London, UK
+  incident_year: 2000
+- title: John Hancock Tower
+  category: structural
+  engineering_domain: skyscrapers
+  failure_mechanism: facade_glass_thermal_wind_fatigue
+  location: Boston, USA
+  incident_year: 1973
+
+# Aerospace
+- title: Mars Climate Orbiter
+  category: aerospace
+  engineering_domain: spacecraft
+  failure_mechanism: unit_conversion_mismatch
+  location: Mars Orbit
+  incident_year: 1999
+- title: Ariane 5 Flight 501
+  category: aerospace
+  engineering_domain: launch_vehicles
+  failure_mechanism: integer_overflow_inertial_reference
+  location: Kourou, French Guiana
+  incident_year: 1996
+- title: Gimli Glider
+  category: aerospace
+  engineering_domain: aviation
+  failure_mechanism: fuel_loading_unit_error
+  location: Manitoba, Canada
+  incident_year: 1983
+- title: De Havilland Comet
+  category: aerospace
+  engineering_domain: aviation
+  failure_mechanism: pressurized_fuselage_fatigue
+  location: Mediterranean
+  incident_year: 1954
+- title: Apollo 12 lightning strike
+  category: aerospace
+  engineering_domain: spacecraft
+  failure_mechanism: exhaust_plume_lightning_trigger
+  location: Florida, USA
+  incident_year: 1969
+
+# Water and Dams
+- title: Teton Dam
+  category: water_and_dams
+  engineering_domain: dams
+  failure_mechanism: internal_erosion_piping
+  location: Idaho, USA
+  incident_year: 1976
+- title: St. Francis Dam
+  category: water_and_dams
+  engineering_domain: dams
+  failure_mechanism: foundation_geology_failure
+  location: California, USA
+  incident_year: 1928
+- title: Oroville Dam spillway
+  category: water_and_dams
+  engineering_domain: dams
+  failure_mechanism: spillway_slab_uplift_erosion
+  location: California, USA
+  incident_year: 2017
+- title: Chicago Flood
+  category: water_and_dams
+  engineering_domain: tunnels
+  failure_mechanism: piling_breach_freight_tunnel
+  location: Chicago, USA
+  incident_year: 1992
+- title: Lake Peigneur
+  category: water_and_dams
+  engineering_domain: mining_hydrology
+  failure_mechanism: salt_mine_borehole_breach
+  location: Louisiana, USA
+  incident_year: 1980
+
+# Energy and Industrial
+- title: 2003 Northeast Blackout
+  category: energy_and_industrial
+  engineering_domain: power_grid
+  failure_mechanism: alarm_software_race_condition_cascade
+  location: North America
+  incident_year: 2003
+- title: Texas power grid freeze of 2021
+  category: energy_and_industrial
+  engineering_domain: power_grid
+  failure_mechanism: unweatherized_generation_cascade
+  location: Texas, USA
+  incident_year: 2021
+- title: Boston Molasses Flood
+  category: energy_and_industrial
+  engineering_domain: industrial_tanks
+  failure_mechanism: brittle_steel_tank_rupture
+  location: Boston, USA
+  incident_year: 1919
+- title: Banqiao Dam
+  category: energy_and_dams
+  engineering_domain: dams
+  failure_mechanism: extreme_rainfall_overtopping
+  location: Henan, China
+  incident_year: 1975
+- title: Three Mile Island
+  category: energy_and_industrial
+  engineering_domain: nuclear
+  failure_mechanism: stuck_relief_valve_human_factors
+  location: Pennsylvania, USA
+  incident_year: 1979
+
+# Maritime and Transport
+- title: Eschede train disaster
+  category: maritime_and_transport
+  engineering_domain: railways
+  failure_mechanism: rubber_damped_wheel_tire_fatigue
+  location: Eschede, Germany
+  incident_year: 1998
+- title: SS Edmund Fitzgerald
+  category: maritime_and_transport
+  engineering_domain: maritime
+  failure_mechanism: hatch_cover_flooding_storm
+  location: Lake Superior
+  incident_year: 1975
+- title: I-35W Mississippi River Bridge
+  category: maritime_and_transport
+  engineering_domain: bridges
+  failure_mechanism: undersized_gusset_plate_buckling
+  location: Minneapolis, USA
+  incident_year: 2007
+- title: Silver Bridge
+  category: maritime_and_transport
+  engineering_domain: bridges
+  failure_mechanism: eyebar_stress_corrosion_cracking
+  location: Point Pleasant, USA
+  incident_year: 1967
+- title: SS Andrea Doria
+  category: maritime_and_transport
+  engineering_domain: maritime
+  failure_mechanism: radar_assisted_collision
+  location: Nantucket, USA
+  incident_year: 1956
+
+# Everyday Engineering
+- title: Round manhole covers
+  category: everyday_engineering
+  engineering_domain: urban_infrastructure
+  failure_mechanism: geometric_drop_prevention
+  location: Global
+- title: Otis elevator safety brake
+  category: everyday_engineering
+  engineering_domain: vertical_transport
+  failure_mechanism: hoisting_cable_snap_arrest
+  location: New York, USA
+  incident_year: 1853
+- title: Railway track expansion and ballast
+  category: everyday_engineering
+  engineering_domain: railways
+  failure_mechanism: thermal_rail_buckling
+  location: Global
+- title: Breakaway highway light poles
+  category: everyday_engineering
+  engineering_domain: road_safety
+  failure_mechanism: shear_base_impact_energy_reduction
+  location: Global
+- title: Bridges icing before roads
+  category: everyday_engineering
+  engineering_domain: road_safety
+  failure_mechanism: convective_heat_loss_bridge_deck
+  location: Global

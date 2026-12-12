@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PublishingMetadata",
+  "type": "object",
+  "required": ["script_id", "title", "alternative_titles", "description", "thumbnail_concept", "tags", "categoryId", "language", "format", "privacyStatus", "synthetic_content_disclosure"],
+  "properties": {
+    "script_id": { "type": "integer" },
+    "title": { "type": "string" },
+    "alternative_titles": { "type": "array", "items": { "type": "string" } },
+    "description": { "type": "string" },
+    "thumbnail_concept": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "categoryId": { "type": "string" },
+    "language": { "type": "string" },
+    "format": { "type": "string", "enum": ["short", "long"] },
+    "privacyStatus": { "type": "string", "enum": ["private", "unlisted", "public"] },
+    "synthetic_content_disclosure": { "type": "boolean" }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Storyboard",
+  "type": "object",
+  "required": ["storyboard_id", "script_id", "aspect_ratio", "total_duration_sec", "scenes"],
+  "properties": {
+    "storyboard_id": { "type": "integer" },
+    "script_id": { "type": "integer" },
+    "aspect_ratio": { "type": "string", "enum": ["9:16", "16:9"] },
+    "total_duration_sec": { "type": "number" },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["scene_id", "scene_type", "estimated_duration", "narration_segment_id", "visual_objective", "highlighted_failure_point", "evidence_claim_ids", "aspect_ratio"]
+      }
+    }
+  }
+}

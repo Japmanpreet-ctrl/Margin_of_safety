@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- UNLOADED AND DISABLED BY DEFAULT. Do not load until Stage 5 live validation is complete. -->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.marginofsafety.daily</string>
+    <key>Disabled</key>
+    <true/>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/japmanpreetsingh/.gemini/antigravity/scratch/margin-of-safety-agent/.venv/bin/mos</string>
+        <string>scheduler</string>
+        <string>run-once</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/Users/japmanpreetsingh/.gemini/antigravity/scratch/margin-of-safety-agent</string>
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>8</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>TZ</key>
+        <string>Asia/Kolkata</string>
+    </dict>
+</dict>
+</plist>

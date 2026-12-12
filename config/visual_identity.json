@@ -1,0 +1,20 @@
+{
+  "brand": "Margin of Safety",
+  "tagline": "Every failure rewrites the blueprint.",
+  "palette": {
+    "background": "#0F172A",
+    "foreground": "#F8FAFC",
+    "normal_system": "#38BDF8",
+    "failure_point": "#EF4444"
+  },
+  "formats": {
+    "short": { "width": 1080, "height": 1920, "aspect_ratio": "9:16", "fps": 30 },
+    "long": { "width": 1920, "height": 1080, "aspect_ratio": "16:9", "fps": 30 }
+  },
+  "pipeline": "animation",
+  "rendering_engine": "remotion",
+  "composition_modes": {
+    "short": "templated",
+    "long": "atelier"
+  }
+}

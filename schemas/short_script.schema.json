@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ShortScript",
+  "type": "object",
+  "required": ["script_id", "topic_id", "version", "format_type", "primary_title", "word_count", "estimated_duration_sec", "status"],
+  "properties": {
+    "script_id": { "type": "integer" },
+    "topic_id": { "type": "integer" },
+    "version": { "type": "integer", "minimum": 1 },
+    "format_type": { "type": "string", "const": "short" },
+    "primary_title": { "type": "string" },
+    "word_count": { "type": "integer" },
+    "estimated_duration_sec": { "type": "number" },
+    "status": { "type": "string" }
+  }
+}
