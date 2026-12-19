@@ -52,3 +52,11 @@ The following records contain five source-linked scene passages and authored dia
 ## Recommendation
 
 Keep the scheduler unregistered. Automatic external-media integration, source-specific retrieval coverage, Blender generation and human film review remain incomplete. No daily production was started.
+
+### Test inventory
+
+The 51-test run covered test_media_acquisition, test_curated_production, test_local_production_integration, test_universal, test_audio_pipeline, test_prompt10_qc, test_prompt8_timeline, test_prompt3_director and test_prompt4_evidence.
+
+The remaining suite was not executed in full. test_oauth_helper and test_stage5_publishing remain unverified because they concern authorization and publishing. test_prompt11_scheduler_and_qc and test_stage7_daily_pipeline remain unverified because their complete workflows can reach publishing-related paths. Other unrun modules include test_prompt2_v2, test_prompt9_integration, test_stage1_foundation, test_stage2_research, test_stage3_editorial and test_stage4_production. Their results are unknown.
+
+The scene review reflects sampled visual frames only. It cannot establish natural pronunciation, mix quality or transition timing without full playback.
