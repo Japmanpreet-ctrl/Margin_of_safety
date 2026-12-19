@@ -1,0 +1,71 @@
+{
+  "nasa": {
+    "count": 5,
+    "sample": [
+      {
+        "title": "KSC-01pp1342",
+        "source": "https://images-assets.nasa.gov/image/KSC-01pp1342/collection.json",
+        "download": "https://images-assets.nasa.gov/image/KSC-01pp1342/KSC-01pp1342~medium.jpg",
+        "creator": "",
+        "date": "2001-07-19T00:00:00Z",
+        "rights": "unknown",
+        "local_path": "",
+        "sha256": ""
+      },
+      {
+        "title": "KSC-01pp1341",
+        "source": "https://images-assets.nasa.gov/image/KSC-01pp1341/collection.json",
+        "download": "https://images-assets.nasa.gov/image/KSC-01pp1341/KSC-01pp1341~medium.jpg",
+        "creator": "",
+        "date": "2001-07-19T00:00:00Z",
+        "rights": "unknown",
+        "local_path": "",
+        "sha256": ""
+      }
+    ],
+    "download_bytes": 157780,
+    "sha256": "608903b5d587aece4d558d16e54bba5234803a603a8cf1dfb43a7bcdfeec803b"
+  },
+  "smithsonian": {
+    "count": 0,
+    "sample": []
+  },
+  "commons": {
+    "count": 0,
+    "sample": []
+  },
+  "usgs": {
+    "count": 1,
+    "sample": [
+      {
+        "title": "Synthesizing Insect Pollinator Ecology Intersections with Oil and Gas Activities to Inform Resource",
+        "source": "https://pubs.usgs.gov/publication/fs20263033",
+        "download": "https://pubs.usgs.gov/fs/2026/3033/fs20263033.pdf",
+        "creator": "",
+        "date": "2026",
+        "rights": "unknown",
+        "local_path": "",
+        "sha256": ""
+      }
+    ],
+    "download_bytes": 20386755,
+    "sha256": "386ebd79f85bbe5d856c553783e2a9d72fbbdc21b7c196606a181b02369a8d29"
+  },
+  "ntsb": {
+    "count": 1,
+    "sample": [
+      {
+        "title": "Fern Hollow investigation",
+        "source": "https://www.ntsb.gov/investigations/accidentreports/reports/hir2402.pdf",
+        "download": "https://www.ntsb.gov/investigations/accidentreports/reports/hir2402.pdf",
+        "creator": "NTSB",
+        "date": "",
+        "rights": "unknown",
+        "local_path": "",
+        "sha256": ""
+      }
+    ],
+    "download_bytes": 7032906,
+    "sha256": "d22ae610f11aa866ec0cf21a0a33e8885b0e77da0bbc736213e49a02556b607e"
+  }
+}
